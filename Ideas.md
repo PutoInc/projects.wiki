@@ -38,3 +38,29 @@ On the "_Sidebar" file, below the "Ideas" link, add the following line:
 \## Specs
 
 \*Scripting language:\* Python
+
+\## Counsel Votes
+
+\* Luiz Felipe Vecchietti
+
+\  * [ ] Approved
+
+\  * [ ] Revise
+
+\  * [ ] Disapproved
+
+\* Olavo Amorim Santos
+
+\  * [ ] Approved
+
+\  * [ ] Revise
+
+\  * [ ] Disapproved
+
+\* Pedro Ferraz
+
+\  * [ ] Approved
+
+\  * [ ] Revise
+
+\  * [ ] Disapproved
