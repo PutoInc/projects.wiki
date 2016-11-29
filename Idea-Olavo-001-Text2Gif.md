@@ -8,3 +8,17 @@ Variation of Text2Image where the text is encoded in multiple frames of a gif im
 
 ## Specs
 *Scripting language:* Python
+
+## Counsel Votes
+* Luiz Felipe Vecchietti
+  * [ ] Approved
+  * [ ] Revise
+  * [ ] Disapproved
+* Olavo Amorim Santos
+  * [ ] Approved
+  * [ ] Revise
+  * [ ] Disapproved
+* Pedro Ferraz
+  * [ ] Approved
+  * [ ] Revise
+  * [ ] Disapproved
