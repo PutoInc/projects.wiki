@@ -1,7 +1,6 @@
-![PutoInc](https://avatars0.githubusercontent.com/u/24236596?v=3&u=ff07e4e99a7d163981da5f7a728bbf79d5407369&s=400)
+# Welcome to the PutoInc projects wiki!
 
-
-# Welcome to the PutoInc projects wiki! 
+![PutoInc](https://avatars0.githubusercontent.com/u/24236596?v=3&u=ff07e4e99a7d163981da5f7a728bbf79d5407369&s=400) 
 
 ## May the force be with us...
 
