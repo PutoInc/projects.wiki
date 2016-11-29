@@ -19,7 +19,7 @@ Put your crazy ideas here (Olavo, your place is here)
 **Side bar link:**
 
 On the "_Sidebar" file, below the "Ideas" link, add the following line:
-  * \[{Idea title}](/PutoInc/projects/Ideas/{Idea title slug})
+\  * \[{Idea title}](/PutoInc/projects/Ideas/{Idea title slug})
 
 **Idea template:**
 
