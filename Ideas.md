@@ -39,7 +39,7 @@ On the "_Sidebar" file, below the "Ideas" link, add the following line:
 
 \*Scripting language:\* Python
 
-\## Counsel Votes
+\## Supreme Counsel Votes
 
 \* Luiz Felipe Vecchietti
 
