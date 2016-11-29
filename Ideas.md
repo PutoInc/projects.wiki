@@ -1,5 +1,5 @@
 ## puto(s)Inc. 
-# Projects ideas
+# Projects ideas :trollface:
 
 ### Founders:
 * Luiz Felipe Vecchietti
