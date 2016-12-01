@@ -2,7 +2,7 @@
 
 # Review Article Generator (RAG)
 
-### by PutoInc
+### by Luiz Felipe Vecchietti
 
 ## Description
 Gerador de reviews com base em banco de dados de artigos científicos.
