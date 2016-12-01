@@ -18,24 +18,24 @@ Can be expanded to generate chords and melody in the future
 
 * Luiz Felipe Vecchietti
 
-\ * [ ] Approved
+ * [ ] Approved
 
-\ * [ ] Revise
+ * [ ] Revise
 
-\ * [ ] Disapproved
+ * [ ] Disapproved
 
 * Olavo Amorim Santos
 
-\ * [ ] Approved
+ * [ ] Approved
 
-\ * [ ] Revise
+ * [ ] Revise
 
-\ * [ ] Disapproved
+ * [ ] Disapproved
 
 * Pedro Ferraz
 
-\ * [ ] Approved
+ * [ ] Approved
 
-\ * [ ] Revise
+ * [ ] Revise
 
-\ * [ ] Disapproved
+ * [ ] Disapproved
