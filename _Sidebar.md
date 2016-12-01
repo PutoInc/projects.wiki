@@ -3,4 +3,5 @@
   * [Olavo - 001 - Text2Gif](/PutoInc/projects/wiki/Idea-Olavo-001-Text2Gif)
   * [Olavo - 002 - Sertanerator](/PutoInc/projects/wiki/Idea-Olavo-002-Sertanerator) 
   * [Olavo - 003 - SciTrends](/PutoInc/projects/wiki/Idea-Olavo-003-SciTrends)
+  * [Luiz - 004 - Review Article Generator (RAG)](/PutoInc/projects/wiki/Idea-Olavo-004-Review-Article-Generator-(RAG))
 * [Projects](/PutoInc/projects/wiki/Projects)
