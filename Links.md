@@ -10,20 +10,17 @@
 Put here some interesting links about hardware, database, implementations, etc.
 
 ## Template:
-### Link {Number}
+### Link {Number} by {Your name}
 ### Description
    {}
-#### {Link}
-### by {Your name}
+#### {Link} 
 
 # Hardware
 
-### Link {1}
+### Link {1} by {Pedro}
 ### Description
    GPU Benchmarks
 #### {http://add-for.com/deep-learning-benchmarks/geforce-gtx-1080-vs-titan-x-maxwell-vs-titan-x-pascal}
-### by {Pedro}
-
 
 # Databases
 
