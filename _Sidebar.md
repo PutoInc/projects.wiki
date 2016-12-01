@@ -2,4 +2,5 @@
 * [Ideas](/PutoInc/projects/wiki/Ideas)
   * [Olavo - 001 - Text2Gif](/PutoInc/projects/wiki/Idea-Olavo-001-Text2Gif)
   * [Olavo - 002 - Sertanerator](/PutoInc/projects/wiki/Idea-Olavo-002-Sertanerator) 
+  * [Olavo - 003 - SciTrends](/PutoInc/projects/wiki/Idea-Olavo-003-SciTrends)
 * [Projects](/PutoInc/projects/wiki/Projects)
