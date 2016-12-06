@@ -6,4 +6,5 @@
   * [Luiz - 004 - Review Article Generator (RAG)](/PutoInc/projects/wiki/Idea-Olavo-004-Review-Article-Generator-(RAG))
 * [Projects](/PutoInc/projects/wiki/Projects)
 * [Links](/PutoInc/projects/wiki/Links)
-  * [Link 001 by Olavo](/PutoInc/projects/wiki/Link-001-by-Olavo)
+  * [Link 001 by Olavo - Book: Natural Language Processing in Python](/PutoInc/projects/wiki/Link-001-by-Olavo)
+  * [Link 002 by Olavo - Machine Learning (Standford)](/PutoInc/projects/wiki/Link-002-by-Olavo-Machine-Learning-(Standford))
