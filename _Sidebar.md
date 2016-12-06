@@ -6,3 +6,4 @@
   * [Luiz - 004 - Review Article Generator (RAG)](/PutoInc/projects/wiki/Idea-Olavo-004-Review-Article-Generator-(RAG))
 * [Projects](/PutoInc/projects/wiki/Projects)
 * [Links](/PutoInc/projects/wiki/Links)
+  * [Link 001 by Olavo](PutoInc/projects/wiki/Link-001-by-Olavo)
